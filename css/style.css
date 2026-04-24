@@ -1,0 +1,425 @@
+:root {
+    --primary-tech: #6366f1; /* Azul eléctrico estilo moderno */
+    --dark-deep: #0f172a;
+    --soft-bg: #f1f5f9;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Requiere importar fuente en header */
+    background-color: var(--soft-bg);
+    color: #334155;
+}
+
+/* Secciones con curvas al estilo Worky */
+.section-curve {
+    position: relative;
+    padding: 100px 0;
+    background: white;
+}
+
+.bg-tech-gradient {
+    background: radial-gradient(circle at top right, #6366f1, #4f46e5, #312e81);
+    color: white;
+    border-radius: 0 0 50px 50px; /* Curva pronunciada abajo */
+}
+
+/* Tarjetas Estilo Bento Box */
+.bento-card {
+    background: white;
+    border-radius: 24px;
+    padding: 2rem;
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.bento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: #e0e7ff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: var(--primary-tech);
+    font-size: 1.5rem;
+}
+
+/* Formulario Estilo Moderno */
+.glass-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 30px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px 20px;
+    border: 2px solid #e2e8f0;
+}
+
+.form-control:focus {
+    border-color: var(--primary-tech);
+    box-shadow: none;
+}
+
+/* Gradiente Animado para el Wow Effect */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.bg-wow {
+    background: linear-gradient(-45deg, #4f46e5, #6366f1, #06b6d4, #3b82f6);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: white;
+    border-radius: 0 0 80px 80px;
+}
+
+/* Banner de Modalidad (Presencial/Remoto) */
+.banner-modalidad {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 15px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.marquee {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Estrellas Pro */
+.star-rating .bi {
+    font-size: 2.5rem;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.star-rating .bi.active {
+    color: #fbbf24;
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px rgba(251, 191, 36, 0.4));
+}
+/* Corrección de visibilidad para el Nav */
+.glass-nav {
+    background: #0f172a !important; /* Azul marino profundo */
+    border-bottom: 2px solid var(--primary-tech);
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: -0.5px;
+}
+
+/* Forzar que la fuente sea Inter */
+body {
+    font-family: 'Inter', sans-serif !important;
+}
+
+.rating-star {
+    font-size: 2.8rem; /* Un poco más grandes */
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.rating-star:hover {
+    transform: scale(1.3) rotate(5deg);
+}
+
+.rating-star.active {
+    filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.6));
+}
+
+.bento-card ul li strong {
+    display: block;
+    color: var(--dark-deep);
+    font-size: 1.1rem;
+}
+
+.bento-card ul li div {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Efecto de sombra al pasar el mouse por los servicios */
+.bento-card:hover {
+    border-color: var(--primary-tech) !important;
+}
+
+/* Banner Publicitario Dinámico */
+.ad-banner {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    transition: transform 0.3s ease;
+}
+
+.ad-banner:hover {
+    transform: translateY(-5px);
+}
+
+/* Listado Contable Senior */
+.list-group-item {
+    background: transparent !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #475569;
+    transition: 0.2s;
+}
+
+.list-group-item:hover {
+    color: var(--primary-tech);
+    padding-left: 10px !important;
+}
+
+/* Estilo para los bloques de Front-End */
+.service-item h5 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.service-item p {
+    border-left: 2px solid rgba(99, 102, 241, 0.3);
+    padding-left: 15px;
+}
+.whatsapp-float {
+    position: fixed !important;
+    width: 65px !important;
+    height: 65px !important;
+    bottom: 30px !important;
+    right: 30px !important;
+    background-color: #25d366 !important;
+    color: #FFF !important;
+    border-radius: 50px !important;
+    text-align: center !important;
+    font-size: 35px !important;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4) !important;
+    z-index: 999999 !important; /* Esto lo pone al frente de TODO */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease-in-out !important;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(5deg) !important;
+    background-color: #128c7e !important;
+}
+
+/* Tooltip lateral */
+.tooltip-wa {
+    position: absolute;
+    right: 80px;
+    background: #0f172a;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.whatsapp-float:hover .tooltip-wa {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* Estilo de Tarjeta de Servicio al estilo Estudio Merca */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    background: #f8fafc;
+    border: 2px solid transparent !important;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background: #fff;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+}
+
+/* Cuando el checkbox está seleccionado */
+input[type="checkbox"]:checked + .card-content {
+    color: var(--primary-tech);
+}
+
+input[type="checkbox"]:checked ~ .bi-plus-circle-fill {
+    color: var(--primary-tech);
+    opacity: 1 !important;
+    transform: rotate(45deg);
+}
+
+.service-card:has(input:checked) {
+    border-color: var(--primary-tech) !important;
+    background: #fff;
+}
+/* Tipografía y Variables */
+:root {
+    --primary-tech: #4f46e5;
+    --dark-deep: #0f172a;
+}
+
+.fw-black { font-weight: 900; }
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--dark-deep);
+}
+.tracking-widest { letter-spacing: 0.2em; }
+
+/* Tarjetas Personalizadas */
+.custom-card {
+    background: #f8fafc;
+    border: 2px solid #f1f5f9;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-card:hover {
+    background: #fff;
+    border-color: var(--primary-tech);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+/* Estado Seleccionado */
+.custom-card:has(input:checked) {
+    background: #fff;
+    border-color: var(--primary-tech);
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.1);
+}
+
+.custom-card:has(input:checked) .bi-plus-circle {
+    color: var(--primary-tech);
+    transform: rotate(45deg);
+}
+
+.custom-card:has(input:checked) .bi-circle {
+    color: var(--primary-tech);
+    background: var(--primary-tech);
+    border-radius: 50%;
+}
+
+.icon-add, .icon-radio {
+    font-size: 1.4rem;
+    transition: 0.3s;
+    color: #cbd5e1;
+}
+
+/* Efectos de la tarjeta de precio */
+.glass-effect {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+/* Efecto de Selección en las Tarjetas */
+.custom-card:has(input:checked) {
+    background: #ffffff !important;
+    border-color: var(--primary-tech) !important;
+    box-shadow: 0 15px 30px rgba(79, 70, 229, 0.15);
+}
+
+.custom-card:has(input:checked) .icon-action {
+    color: var(--primary-tech);
+    transform: rotate(45deg); /* El + se vuelve x */
+}
+
+.custom-card:has(input:checked) .fw-bold {
+    color: var(--primary-tech);
+}
+
+.icon-action {
+    font-size: 1.5rem;
+    color: #cbd5e1;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Scrollbar personalizado para el carrito lateral */
+#lista-carrito::-webkit-scrollbar {
+    width: 4px;
+}
+#lista-carrito::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+/* Resumen Lateral Estilo Agencia */
+.sticky-top .bg-dark {
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+#totalDisplay {
+    font-size: 3.5rem;
+    line-height: 1;
+    margin-top: 10px;
+    letter-spacing: -2px;
+}
+
+/* Efecto de 'Item' en el carrito */
+.cart-item {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+/* Inputs estilo Estudio Merca */
+.custom-input {
+    border: 2px solid #f1f5f9 !important;
+    background-color: #f8fafc !important;
+    padding: 15px 20px !important;
+    border-radius: 15px !important;
+    transition: all 0.3s ease !important;
+}
+
+.custom-input:focus {
+    background-color: #ffffff !important;
+    border-color: var(--primary-tech) !important;
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.05) !important;
+    outline: none;
+}
+
+.tracking-wider {
+    letter-spacing: 1px;
+    color: #64748b;
+}
+
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+}
+
+.hover-lift {
+    transition: transform 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-3px);
+}
